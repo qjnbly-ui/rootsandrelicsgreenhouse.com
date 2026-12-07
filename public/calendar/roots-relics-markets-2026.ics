@@ -86,9 +86,10 @@ DESCRIPTION:Antiques and Christmas finds\, a hot apple cider bar\, and a sn
 END:VEVENT
 BEGIN:VEVENT
 UID:christmas-market-2026@rootsandrelicsgreenhouse.com
-DTSTAMP:20260822T000000Z
+DTSTAMP:20261207T050000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261213
 SUMMARY:Christmas Market — Roots & Relics Greenhouse
 LOCATION:Roots & Relics Greenhouse\, Southern Oregon
 DESCRIPTION:Save the date. Market hours and visit details will be shared closer to the gathering.

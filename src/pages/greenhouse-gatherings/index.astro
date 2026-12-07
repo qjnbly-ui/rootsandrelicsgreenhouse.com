@@ -1,9 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import HolidayGreenhouse from '../../components/HolidayGreenhouse.astro';
 import PublicCalendar from '../../components/PublicCalendar.astro';
 import { site } from '../../data/site';
-import { holidayGreenhouse } from '../../data/events';
 import { imageUrl } from '../../lib/image-assets';
 import '../../styles/gatherings.css';
 
@@ -33,27 +31,13 @@ const gatheringHighlights = [
 
 const upcomingGatherings = [
   {
-    title: 'Holiday Greenhouse',
-    month: 'November',
-    days: '27–29',
-    datetime: '2026-11-27',
-    end: holidayGreenhouse.end,
-    calendar: holidayGreenhouse.calendar,
-    detail: holidayGreenhouse.journal,
-    note: holidayGreenhouse.shortHours,
-    image: '85-vignette-wooden-tools.jpg',
-    alt: 'Antique wooden kitchen tools gathered in an old wooden firkin',
-    position: '51% 58%',
-    stamp: 'Warmly',
-    stampDetail: 'for the holidays',
-  },
-  {
     title: 'Christmas Market',
     month: 'December',
-    days: '10–13',
+    days: '10–12',
     datetime: '2026-12-10',
-    end: '2026-12-14T00:00:00-08:00',
+    end: '2026-12-13T00:00:00-08:00',
     calendar: '/calendar/christmas-market-2026.ics',
+    detail: '/from-the-greenhouse/?post=0610dbf9-b823-4a45-9437-7233d86777e6',
     image: '86-vignette-thread.jpg',
     alt: 'A red and gold striped vintage umbrella resting on an antique wooden surface',
     position: '54% 58%',
@@ -93,8 +77,6 @@ const upcomingGatherings = [
         <h1 id="gatherings-title" class="reveal">Come spend<br />the day <em>with us.</em></h1>
       </div>
     </section>
-
-    <HolidayGreenhouse />
 
     <PublicCalendar compact />
 
