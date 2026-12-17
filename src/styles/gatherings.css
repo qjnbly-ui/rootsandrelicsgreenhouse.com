@@ -1302,6 +1302,16 @@
   font: italic 300 16px / 1.15 var(--serif);
 }
 
+.gatherings-date-name p a {
+  color: var(--forest);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.gatherings-date-name p a:hover {
+  color: var(--rust);
+}
+
 .gatherings-date-row time {
   display: flex;
   align-items: baseline;
