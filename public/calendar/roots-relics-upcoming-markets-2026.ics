@@ -5,22 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Roots & Relics 2026 Markets
 BEGIN:VEVENT
-UID:christmas-market-2026@rootsandrelicsgreenhouse.com
-DTSTAMP:20261207T050000Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261213
-SUMMARY:Christmas Market — Roots & Relics Greenhouse
-LOCATION:Roots & Relics Greenhouse\, Southern Oregon
-DESCRIPTION:Save the date. Market hours and visit details will be shared closer to the gathering.
-END:VEVENT
-BEGIN:VEVENT
 UID:eleventh-hour-market-2026@rootsandrelicsgreenhouse.com
-DTSTAMP:20260822T000000Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-SUMMARY:The Eleventh Hour Market — Roots & Relics Greenhouse
-LOCATION:Roots & Relics Greenhouse\, Southern Oregon
-DESCRIPTION:Come by\, we'll help you pull it off. Market hours and visit details will be shared closer to the gathering.
+DTSTAMP:20261217T190000Z
+SEQUENCE:1
+DTSTART;TZID=America/Los_Angeles:20261223T100000
+DTEND;TZID=America/Los_Angeles:20261223T180000
+SUMMARY:The “Eleventh Hour” Sale — Roots & Relics Greenhouse
+LOCATION:13221 Mann Road\, Klamath Falls\, Oregon
+DESCRIPTION:For those with a few gifts yet to find\, or simply a desire to 
+ enjoy the last few days of the Christmas season\, we’re opening the gree
+ nhouse one final time this year. https://www.rootsandrelicsgreenhouse.com/
+ from-the-greenhouse/?post=8bd5af4c-5404-490f-bb04-2a09222ed766
 END:VEVENT
 END:VCALENDAR

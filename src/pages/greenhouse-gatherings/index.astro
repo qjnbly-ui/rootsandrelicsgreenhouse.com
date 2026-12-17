@@ -31,27 +31,14 @@ const gatheringHighlights = [
 
 const upcomingGatherings = [
   {
-    title: 'Christmas Market',
-    month: 'December',
-    days: '10–12',
-    datetime: '2026-12-10',
-    end: '2026-12-13T00:00:00-08:00',
-    calendar: '/calendar/christmas-market-2026.ics',
-    detail: '/from-the-greenhouse/?post=0610dbf9-b823-4a45-9437-7233d86777e6',
-    image: '86-vignette-thread.jpg',
-    alt: 'A red and gold striped vintage umbrella resting on an antique wooden surface',
-    position: '54% 58%',
-    stamp: 'Merry',
-    stampDetail: '& bright',
-  },
-  {
-    title: 'The Eleventh Hour Market',
+    title: 'The “Eleventh Hour” Sale',
     month: 'December',
     days: '23',
     datetime: '2026-12-23',
     end: '2026-12-24T00:00:00-08:00',
     calendar: '/calendar/eleventh-hour-market-2026.ics',
-    note: "Come by, we'll help you pull it off.",
+    note: 'Wednesday, 10 AM–6 PM · 13221 Mann Road, Klamath Falls',
+    detail: '/from-the-greenhouse/?post=8bd5af4c-5404-490f-bb04-2a09222ed766',
     image: '92-vignette-still-life.jpg',
     alt: 'An antique clock, dried botanicals, and a brass swan arranged in a greenhouse vignette',
     position: '46% 48%',
@@ -103,7 +90,7 @@ const upcomingGatherings = [
               <h3>{gathering.title}</h3>
               <time datetime={gathering.datetime}><span>{gathering.month}</span> <em>{gathering.days}</em></time>
               {gathering.note && <p>{gathering.note}</p>}
-              {gathering.detail && <p><a href={gathering.detail}>Market details and directions →</a></p>}
+              {gathering.detail && <p><a href={gathering.detail}>Read the announcement →</a></p>}
             </div>
             <div class="gatherings-date-footer">
               <a href={gathering.calendar} download aria-label={`Save ${gathering.title} to your calendar`}>
